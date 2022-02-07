@@ -27,7 +27,7 @@ new CLICommand({
 		const parameters = new ParametersHelper(options);
 		const arweave = getArweaveFromURL(parameters.getGateway());
 
-		const dryRun = !!parameters.getParameterValue(DryRunParameter);
+		const dryRun = parameters.isDryRun();
 		const folderId = parameters.getRequiredParameterValue(FolderIdParameter, EID);
 		const newParentFolderId = parameters.getRequiredParameterValue(ParentFolderIdParameter, EID);
 
